@@ -1,13 +1,13 @@
 <template>
   <header class="bar">
     <strong>Fieldnotes</strong>
-    <SignedOut>
+    <Show when="signed-out">
       <NuxtLink to="/sign-in">Sign in</NuxtLink>
-    </SignedOut>
-    <SignedIn>
+    </Show>
+    <Show when="signed-in">
       <NuxtLink to="/notes">Notes</NuxtLink>
       <UserButton />
-    </SignedIn>
+    </Show>
   </header>
   <main>
     <NuxtPage />
